@@ -1,0 +1,2 @@
+Based on Relief Studio source commit 037e4a44ca5007ef4398fac6192d22f16e130350.
+This standalone distribution adds relative asset paths, portable verification output, npm scripts, and deployment documentation/configuration.

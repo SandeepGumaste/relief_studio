@@ -1,0 +1,38 @@
+{
+  "name": "relief-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "verify": "node --import tsx scripts/verify.ts",
+    "preview": "vite preview --host 0.0.0.0",
+    "verify:lean": "node --import tsx scripts/verify-lean.ts"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "^0.180.0",
+    "@react-three/fiber": "^9.3.0",
+    "@react-three/drei": "^10.7.0",
+    "jszip": "^3.10.1",
+    "jspdf": "^3.0.3",
+    "lucide-react": "^0.468.0",
+    "manifold-3d": "3.5.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2",
+    "vite": "^7.1.7",
+    "@vitejs/plugin-react": "^5.0.4",
+    "tailwindcss": "^4.1.13",
+    "@tailwindcss/vite": "^4.1.13",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/three": "^0.180.0",
+    "tsx": "^4.20.5"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
